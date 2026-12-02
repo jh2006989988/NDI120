@@ -37,7 +37,7 @@ jobs:
           set -euo pipefail
           xcodebuild -project NDI120.xcodeproj -scheme NDI120 -configuration Debug \
             -destination 'generic/platform=iOS Simulator' -sdk iphonesimulator \
-            -derivedDataPath "$RUNNER_TEMP/ndi120-derived" CODE_SIGNING_ALLOWED=NO build \
+            -derivedDataPath "$RUNNER_TEMP/ndi120-derived" OTHER_LDFLAGS= CODE_SIGNING_ALLOWED=NO build \
             2>&1 | tee "$GITHUB_WORKSPACE/artifacts/build.log"
 
       - name: Package the simulator app
