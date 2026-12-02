@@ -1,0 +1,4 @@
+// Scripts/configure.py makes a timestamped backup before replacing this file.
+NDI_BUNDLE_BASE = com.local.NDI120
+NDI_APP_GROUP = group.com.local.NDI120
+NDI_TEAM_ID =

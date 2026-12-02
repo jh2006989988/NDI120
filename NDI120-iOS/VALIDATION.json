@@ -1,0 +1,22 @@
+{
+  "swift_files_parsed": 11,
+  "swift_syntax_errors": [],
+  "plist_files_parsed": 5,
+  "xcode_objects": 120,
+  "xcode_object_references_valid": true,
+  "limitation": "Syntax/structure validation only. No Apple SDK type check, Xcode build or device execution was performed.",
+  "python_files_parsed": 5,
+  "receiver_unit_tests": {
+    "passed": 7,
+    "input": "synthetic frame records, no real NDI connection"
+  },
+  "ndi_ctypes_layout": {
+    "pointer_bits": 64,
+    "source_size": 16,
+    "receive_settings_size": 40,
+    "video_frame_size": 72
+  },
+  "device_tested": false,
+  "xcode_build_tested": false,
+  "actual_120fps_verified": false
+}
